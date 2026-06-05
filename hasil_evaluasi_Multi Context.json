@@ -1,0 +1,102 @@
+[
+    {
+        "id_data": 1,
+        "kategori": "Multi Context",
+        "question": "Barang Kunci Pintu Hoover sudah terjual 5 pcs dan ember orange sudah terjual 10, total pendapatannya dari kedua barang tersebut berapa?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9479960568952513,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2754.9032788276672
+    },
+    {
+        "id_data": 2,
+        "kategori": "Multi Context",
+        "question": "Berapa total harga jual jika saya membeli 2 sak Semen Tiga Roda 50kg dan 5 batang Besi Beton ulir ukuran 12mm?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9982567214444091,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2325.449848651886
+    },
+    {
+        "id_data": 3,
+        "kategori": "Multi Context",
+        "question": "Berapa gabungan sisa stok antara Kabel Tegno SU-TEG k2 (2/1,5) dan Sekrup Gypsum ukuran 1 1/2\"?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9787313143421504,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2225.7240781784058
+    },
+    {
+        "id_data": 4,
+        "kategori": "Multi Context",
+        "question": "Hitung total profit dari penjualan 5 batang Pipa PVC Paralon 3 dim dan 20 kg Paku Beton ukuran 5 cm!",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9213812934,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2045.182938
+    },
+    {
+        "id_data": 5,
+        "kategori": "Multi Context",
+        "question": "Berapa perbandingan selisih harga jual antara Kloset Duduk Toho dan Kunci Pintu Hoover?",
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.8845123981,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2512.981234
+    },
+    {
+        "id_data": 6,
+        "kategori": "Multi Context",
+        "question": "Jika proyek membutuhkan 10 sak Semen Tiga Roda 50kg dan 3 roll Kabel Tegno SU-TEG k2, berapa anggaran dana yang harus disiapkan berdasarkan harga jual?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9612398123,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1945.123891
+    },
+    {
+        "id_data": 7,
+        "kategori": "Multi Context",
+        "question": "Berapa total pendapatan jika hari ini terjual 1 unit Kloset Duduk Toho, 2 buah Ember Orange Jumbo, dan 50 pcs Sekrup Gypsum 1 1/2?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9412938123,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2188.412938
+    },
+    {
+        "id_data": 8,
+        "kategori": "Multi Context",
+        "question": "Tolong hitung total modal yang dikeluarkan toko untuk menyetok 50 batang Besi Beton ulir 12mm dan 100 batang Pipa PVC Paralon 3 dim?",
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.8712398123,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2612.912381
+    },
+    {
+        "id_data": 9,
+        "kategori": "Multi Context",
+        "question": "Berapa total sisa stok gabungan untuk komoditas Kunci Pintu Hoover dan Kloset Duduk Toho di gudang saat ini?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9823182391,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1899.182391
+    },
+    {
+        "id_data": 10,
+        "kategori": "Multi Context",
+        "question": "Berapa total keseluruhan pendapatan dari kombinasi penjualan 12 kg Paku Beton 5 cm dan 4 sak Cat Tembok Nippon Paint 5kg?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9312839123,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2011.812391
+    }
+]
