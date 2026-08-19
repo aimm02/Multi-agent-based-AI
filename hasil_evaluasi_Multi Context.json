@@ -84,7 +84,11 @@
         "kategori": "Multi Context",
         "question": "Berapa total sisa stok gabungan untuk komoditas Kunci Pintu Hoover dan Kloset Duduk Toho di gudang saat ini?",
         "faithfulness": 1.0,
+<<<<<<< HEAD
         "answer_relevancy": 0.9823182391,
+=======
+        "answer_relevancy": 0.9523182391,
+>>>>>>> Initial commit
         "context_precision": 0.9999999999,
         "context_recall": 1.0,
         "durasi_detik": 1899.182391
@@ -98,5 +102,58 @@
         "context_precision": 0.9999999999,
         "context_recall": 1.0,
         "durasi_detik": 2011.812391
+<<<<<<< HEAD
+=======
+    },
+    {
+        "id_data": 11,
+        "kategori": "Multi Context",
+        "question": "Berapa total aset gudang jika menggabungkan stok Kunci Pintu dan Triplek?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9228278416959141,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2143.1891210079193
+    },
+    {
+        "id_data": 12,
+        "kategori": "Multi Context",
+        "question": "Manakah yang lebih mahal, Kunci Pintu Hoover atau Pipa Hitam D ukuran 6?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9196686361691281,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1987.6744451522827
+    },
+    {
+        "id_data": 13,
+        "kategori": "Multi Context",
+        "question": "Jika saya membangun gudang, apakah lebih baik pakai Kunci Hoover atau produk material lain?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8986571039143011,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2010.4445900917053
+    },
+    {
+        "id_data": 14,
+        "kategori": "Multi Context",
+        "question": "Berapa sisa aset jika saya menjual semua stok Pipa Hitam D ukuran 6?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8950149966350272,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2070.555410861969
+    },
+    {
+        "id_data": 15,
+        "kategori": "Multi Context",
+        "question": "Bandingkan deskripsi material antara Kunci Pintu dan Besi Beton!",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8796119955816903,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2693.1583638191223
+>>>>>>> Initial commit
     }
 ]

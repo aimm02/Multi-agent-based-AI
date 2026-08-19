@@ -98,5 +98,58 @@
         "context_precision": 0.9999999999,
         "context_recall": 1.0,
         "durasi_detik": 2133.944265782346
+<<<<<<< HEAD
+=======
+    },
+    {
+        "id_data": 11,
+        "kategori": "Function Calling",
+        "question": "Berapa selisih harga jual dan harga modal untuk Sekrup Gypsum ukuran 1 1/2?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.919587150195076,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1903.94326902346
+    },
+    {
+        "id_data": 12,
+        "kategori": "Function Calling",
+        "question": "Berapa total nilai aset stok Besi Beton ulir 12mm jika seluruh sisa stok dikalikan dengan harga modalnya?",
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.879587665395089,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "durasi_detik": 2811.01726512346
+    },
+    {
+        "id_data": 13,
+        "kategori": "Function Calling",
+        "question": "Toko berhasil menjual 50 kg Paku Beton ukuran 5 cm, berapa total pendapatan yang dihasilkan?",
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.90498195213064681,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2325.449848651886
+    },
+    {
+        "id_data": 14,
+        "kategori": "Function Calling",
+        "question": "Berapa total pengeluaran modal untuk mendatangkan 8 unit Kloset Duduk Toho?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.937587191381076,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2108.5880258083344
+    },
+    {
+        "id_data": 15,
+        "kategori": "Function Calling",
+        "question": "Jika Pipa PVC Paralon ukuran 3 dim terjual 30 batang, berapa pendapatan kotor yang didapatkan toko?",
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.8994359373020645,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "durasi_detik": 2098.2852869033813
+>>>>>>> Initial commit
     }
 ]

@@ -11,6 +11,7 @@ def operasional_node(state: AgentState):
     query = state["messages"][0].content
     
     # Generate Query SQL
+<<<<<<< HEAD
     sys_sql = SystemMessage(content="""Anda adalah Data Engineer pembuat SQL SQLite untuk tabel 'stok_harga' (kolom: nama_barang, stok, harga_jual, harga_modal).
 
     ATURAN MUTLAK:
@@ -28,6 +29,22 @@ def operasional_node(state: AgentState):
 
     User: "Cat tembok terjual 5 dan paku beton 10, totalnya berapa?"
     SQL: SELECT nama_barang, harga_jual FROM stok_harga WHERE nama_barang LIKE '%Cat tembok%' OR nama_barang LIKE '%paku beton%';""")
+=======
+    sys_sql = SystemMessage(content="""Anda adalah AI Data Engineer untuk database SQLite.
+    Tabel yang tersedia: 'stok_harga'.
+    Kolom yang tersedia: 'nama_barang', 'stok', 'harga_jual', 'harga_modal'.
+
+    ATURAN MUTLAK:
+    1. Output HANYA berupa query SQL murni. DILARANG memberikan teks penjelasan, markdown, atau basa-basi.
+    2. DILARANG menggunakan fungsi agregasi atau operasi matematika (SUM, COUNT, +, -, *, /) di dalam SQL.
+    3. WAJIB gunakan klausa LIKE '%[kata_kunci]%' untuk pencarian nama barang yang fleksibel.
+    4. Ekstrak nama produk dari pertanyaan user dan jadikan kata kunci pencarian.
+
+    POLA QUERY:
+    - 1 Entitas: SELECT harga_jual FROM stok_harga WHERE nama_barang LIKE '%[Entitas]%' LIMIT 1;
+    - Multi-Entitas: SELECT nama_barang, harga_jual FROM stok_harga WHERE nama_barang LIKE '%[Entitas 1]%' OR nama_barang LIKE '%[Entitas 2]%';
+    """)
+>>>>>>> Initial commit
     
     raw_response = llm.invoke([sys_sql, HumanMessage(content=query)]).content.strip()
     
@@ -46,12 +63,17 @@ def operasional_node(state: AgentState):
     data_sql = tool_warehouse_sql.invoke(sql_query)
     print(f"\nHasil Dari Database: {data_sql}")
     
+<<<<<<< HEAD
     # Cek Kata Kunci Matematika
+=======
+    # Kata Kunci Matematika
+>>>>>>> Initial commit
     math_keywords = ["total", "profit", "selisih", "*", "terjual", "pendapatan", "pcs", "buah", "jumlah", "kali", "+", "-"]
     
     if any(keyword in query.lower() for keyword in math_keywords):
         print("\nInstruksi perhitungan terdeteksi, memicu Kalkulator...")
         
+<<<<<<< HEAD
     # Generate Rumus Kalkulator
         sys_calc = SystemMessage(content="""Anda adalah Kalkulator Translator.
         Tugas: Mengubah teks pertanyaan menjadi rumus matematika angka.
@@ -69,6 +91,21 @@ def operasional_node(state: AgentState):
         Query: "Semen 5 pcs dan Pipa Air 10 pcs"
         Data DB: [('Semen', 50000), ('Pipa Air', 20000)]
         Output: (50000*5)+(20000*10)""")
+=======
+        # Generate Rumus Kalkulator
+        sys_calc = SystemMessage(content="""Anda adalah AI Pengekstrak Rumus Matematika.
+        Tugas: Mengubah teks pertanyaan dan data mentah menjadi rumus matematika absolut.
+
+        ATURAN MUTLAK:
+        1. Output HANYA berupa rumus angka (contoh: 50000*5).
+        2. DILARANG menulis teks, mata uang (Rp), koma pemisah ribuan, atau spasi.
+        3. Identifikasi 'Harga' dari Data DB dan kalikan/jumlahkan dengan 'Kuantitas' dari pertanyaan user.
+
+        POLA RUMUS:
+        - Jika 1 barang: [Harga]*[Kuantitas]
+        - Jika banyak barang: ([Harga A]*[Kuantitas A])+([Harga B]*[Kuantitas B])
+        """)
+>>>>>>> Initial commit
         
         rumus = llm.invoke([sys_calc, HumanMessage(content=f"Query: {query}\nData DB: {data_sql}")]).content.strip()
         

@@ -1,0 +1,31 @@
+No;Kategori;Prompt;Ground Truth
+1;Retrieval;Berapa harga jual Kunci Pintu Hoover?;Rp. 100.000
+2;Retrieval;Berapa sisa stok untuk Kabel Tegno SU-TEG k2 (2/1,5)?;25
+3;Retrieval;Berapa harga modal dari Semen Tiga Roda 50kg?;Rp. 65.000
+4;Retrieval;Apa kegunaan utama dari Pipa PVC Paralon ukuran 3 dim?;Saluran pembuangan air bersih dan limbah rumah tangga
+5;Retrieval;Berapa harga jual Paku Beton ukuran 5 cm?;Rp. 25.000
+6;Retrieval;Berapa stok yang tersedia untuk Kloset Duduk Toho?;8
+7;Retrieval;Berapa harga modal Ember Orange ukuran Jumbo?;Rp. 8.000
+8;Retrieval;Apa spesifikasi material mendasar dari Cat Tembok Nippon Paint 5kg?;Berbahan dasar akrilik dengan daya tahan cuaca tinggi
+9;Retrieval;"Berapa harga jual Sekrup Gypsum ukuran 1 1/2""?";Rp. 15.000
+10;Retrieval;Berapa sisa stok Besi Beton ulir ukuran 12mm?;150
+11;Function Calling;Kunci Pintu Hoover sudah terjual 5 pcs, berapa total pendapatannya?;Rp. 50.0000
+12;Function Calling;Jika Ember Orange ukuran Jumbo terjual 12 buah, berapa jumlah uang yang diterima?;Rp. 120.000
+13;Function Calling;Berapa keuntungan atau profit dari penjualan 1 pcs Kloset Duduk Toho jika dihitung dari selisih harga jual dan modal?;Rp. 350.000
+14;Function Calling;Berapa total harga modal untuk pembelian 20 roll Kabel Tegno SU-TEG k2 (2/1,5)?;Rp. 900.000
+15;Function Calling;Jika Semen Tiga Roda 50kg laku sebanyak 15 sak, berapa total nilai penjualannya?;Rp. 1.125.000
+16;Function Calling;"Berapa selisih harga jual dan harga modal untuk Sekrup Gypsum ukuran 1 1/2""?";Rp. 3.000
+17;Function Calling;Berapa total nilai aset stok Besi Beton ulir 12mm jika seluruh sisa stok dikalikan dengan harga modalnya?;Rp. 12.750.000
+18;Function Calling;Toko berhasil menjual 50 kg Paku Beton ukuran 5 cm, berapa total pendapatan yang dihasilkan?;Rp. 1.250.000
+19;Function Calling;Berapa total pengeluaran modal untuk mendatangkan 8 unit Kloset Duduk Toho?;Rp. 7.600.000
+20;Function Calling;Jika Pipa PVC Paralon ukuran 3 dim terjual 30 batang, berapa pendapatan kotor yang didapatkan toko?;Rp. 1.350.000
+21;Multi Context;Barang Kunci Pintu Hoover sudah terjual 5 pcs dan ember orange sudah terjual 10, total pendapatannya dari kedua barang tersebut berapa?;Rp. 600.000
+22;Multi Context;Berapa total harga jual jika saya membeli 2 sak Semen Tiga Roda 50kg dan 5 batang Besi Beton ulir ukuran 12mm?;Rp. 625.000
+23;Multi Context;"Berapa gabungan sisa stok antara Kabel Tegno SU-TEG k2 (2/1,5) dan Sekrup Gypsum ukuran 1 1/2""?";1025
+24;Multi Context;Hitung total profit dari penjualan 5 batang Pipa PVC Paralon 3 dim dan 20 kg Paku Beton ukuran 5 cm!;Rp. 175.000
+25;Multi Context;Berapa perbandingan selisih harga jual antara Kloset Duduk Toho dan Kunci Pintu Hoover?;Rp. 1.200.000
+26;Multi Context;Jika proyek membutuhkan 10 sak Semen Tiga Roda 50kg dan 3 roll Kabel Tegno SU-TEG k2, berapa anggaran dana yang harus disiapkan berdasarkan harga jual?;Rp. 910.000
+27;Multi Context;"Berapa total pendapatan jika hari ini terjual 1 unit Kloset Duduk Toho, 2 buah Ember Orange Jumbo, dan 50 pcs Sekrup Gypsum 1 1/2""?";Rp. 2.070.000
+28;Multi Context;Tolong hitung total modal yang dikeluarkan toko untuk menyetok 50 batang Besi Beton ulir 12mm dan 100 batang Pipa PVC Paralon 3 dim?;Rp. 7.250.000
+29;Multi Context;Berapa total sisa stok gabungan untuk komoditas Kunci Pintu Hoover dan Kloset Duduk Toho di gudang saat ini?;23
+30;Multi Context;Berapa total keseluruhan pendapatan dari kombinasi penjualan 12 kg Paku Beton 5 cm dan 4 sak Cat Tembok Nippon Paint 5kg?;Rp. 900.000
