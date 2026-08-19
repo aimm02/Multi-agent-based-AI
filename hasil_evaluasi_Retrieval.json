@@ -1,0 +1,152 @@
+[
+    {
+        "id_data": 1,
+        "kategori": "Retrieval",
+        "question": "Berapa harga jual Kunci Pintu Hoover?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9516024340950641,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2108.5880258083344
+    },
+    {
+        "id_data": 2,
+        "kategori": "Retrieval",
+        "question": "Berapa sisa stok untuk Kabel Tegno SU-TEG k2 (2/1,5)?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.8794352373020645,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1977.6169290542603
+    },
+    {
+        "id_data": 3,
+        "kategori": "Retrieval",
+        "question": "Berapa harga modal dari Semen Tiga Roda 50kg?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9238939113796901,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1929.240021944046
+    },
+    {
+        "id_data": 4,
+        "kategori": "Retrieval",
+        "question": "Apa kegunaan utama dari Pipa PVC Paralon ukuran 3 dim?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7693050641223982,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1875.975783109665
+    },
+    {
+        "id_data": 5,
+        "kategori": "Retrieval",
+        "question": "Berapa harga jual Paku Beton ukuran 5 cm?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9990827357731273,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2098.2852869033813
+    },
+    {
+        "id_data": 6,
+        "kategori": "Retrieval",
+        "question": "Berapa stok yang tersedia untuk Kloset Duduk Toho?",
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.9853320449404043,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1888.4166569709778
+    },
+    {
+        "id_data": 7,
+        "kategori": "Retrieval",
+        "question": "Berapa harga modal Ember Orange ukuran Jumbo?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9538195303187308,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1905.9195041656494
+    },
+    {
+        "id_data": 8,
+        "kategori": "Retrieval",
+        "question": "Apa spesifikasi material mendasar dari Cat Tembok Nippon Paint 5kg?",
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.6902370879424877,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1865.3074550628662
+    },
+    {
+        "id_data": 9,
+        "kategori": "Retrieval",
+        "question": "Berapa harga jual Sekrup Gypsum ukuran 1 1/2\"?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9367750084059155,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1989.934988975525
+    },
+    {
+        "id_data": 10,
+        "kategori": "Retrieval",
+        "question": "Berapa sisa stok Besi Beton ulir ukuran 12mm?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 1.0,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 2716.621817111969
+    },
+    {
+        "id_data": 11,
+        "kategori": "Retrieval",
+        "question": "Apakah Pipa Hitam D ukuran 6 tersedia dalam stok?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9959020464404043,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1288.4160489709778
+    },
+    {
+        "id_data": 12,
+        "kategori": "Retrieval",
+        "question": "Sebutkan bahan dasar yang digunakan untuk Kunci Pintu Hoover!",
+        "faithfulness": 1.0,
+        "answer_relevancy": 1.0,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1705.9195041656494
+    },
+    {
+        "id_data": 13,
+        "kategori": "Retrieval",
+        "question": "Apa fungsi utama dari Triplek 3mm menurut dokumen?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 1.0,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1509.3075080634662
+    },
+    {
+        "id_data": 14,
+        "kategori": "Retrieval",
+        "question": "Berapa ukuran standar untuk Besi Beton ulir 12mm?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9367750084059155,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1629.934918975525
+    },
+    {
+        "id_data": 15,
+        "kategori": "Retrieval",
+        "question": "Apakah ada stok untuk Kunci Pintu Hoover?",
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.8767750084059155,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "durasi_detik": 1696.621417131969
+    }
+]
