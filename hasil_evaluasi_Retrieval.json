@@ -98,6 +98,11 @@
         "context_precision": 0.9999999999,
         "context_recall": 1.0,
         "durasi_detik": 2716.621817111969
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> edde42d
     },
     {
         "id_data": 11,
@@ -148,5 +153,9 @@
         "context_precision": 0.9999999999,
         "context_recall": 1.0,
         "durasi_detik": 1696.621417131969
+<<<<<<< HEAD
+=======
+>>>>>>> Initial commit
+>>>>>>> edde42d
     }
 ]

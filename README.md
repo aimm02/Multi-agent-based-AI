@@ -1,0 +1,5 @@
+# Multi-agent-based-AI
+
+This repository contains the implementation of an industrial-grade Autonomous Multi-Agent Agentic RAG system, designed to digitize and automate enterprise operational workflows, including inventory tracking and financial calculations. Built to operate efficiently on resource-constrained local hardware (Edge Computing), the system orchestrates specialized AI agents using LangGraph and a quantized Qwen2.5-3B model.
+
+Unlike traditional passive RAG architectures, this project leverages a Hybrid Database System (ChromaDB and SQLite) to seamlessly process both unstructured semantic text and structured quantitative data. To ensure enterprise-level reliability, the system features Function Calling for deterministic mathematical accuracy and autonomous Self-Correction logic to actively mitigate AI hallucinations. Developed under the Evaluation-Driven Development (EDD) methodology, the pipeline is rigorously validated using the RAGAS framework, achieving an exceptional 0.96 cumulative score for faithfulness and context precision.
