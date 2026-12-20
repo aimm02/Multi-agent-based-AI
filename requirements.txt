@@ -1,0 +1,29 @@
+# Orchestration & LLM Frameworks
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-experimental
+
+# Vector Store & Embeddings
+langchain-chroma
+chromadb
+langchain-huggingface
+sentence-transformers
+torch
+transformers
+
+# Local LLM & Evaluation
+ollama
+ragas
+datasets
+
+# Data Processing, SQL & Document Loaders
+pandas
+sqlalchemy
+pypdf
+openpyxl
+
+# Web Prototype UI
+flask
+python-dotenv
